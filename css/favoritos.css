@@ -1,0 +1,126 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #05080d;
+    color: #e8f1ff;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+/* TITULO */
+
+h1 {
+    color: #168cff;
+    font-size: 32px;
+    margin-bottom: 25px;
+    text-shadow: 0 0 5px #0066aa;
+}
+
+/* LINK VOLTAR */
+
+a {
+    display: inline-block;
+    text-decoration: none;
+    color: #168cff;
+    border: 1px solid #168cff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    transition: 0.3s;
+}
+
+a:hover {
+    background: #10243a;
+    box-shadow: 0 0 8px #0066aa;
+}
+
+/* CARDS */
+
+#favoritos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#favoritos > div {
+    background: #0b111b;
+    border: 1px solid #075ca8;
+    border-radius: 12px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+#favoritos > div:hover {
+    border-color: #168cff;
+    box-shadow: 0 0 8px #064b80;
+}
+
+/* TITULO DA MUSICA */
+
+h3 {
+    color: #ffffff;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* PLAYER */
+
+audio {
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+/* BOTAO REMOVER */
+
+button {
+    background: #080d15;
+    color: #168cff;
+    border: 1px solid #075ca8;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #10243a;
+    border-color: #168cff;
+    box-shadow: 0 0 6px #064b80;
+}
+
+/* MENSAGEM */
+
+#mensagem {
+    color: #168cff;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    #favoritos > div {
+        padding: 15px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+}

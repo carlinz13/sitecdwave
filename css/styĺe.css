@@ -1,0 +1,376 @@
+
+/* FUNDO */
+
+body {
+    background: #020611;
+    color: white;
+    margin: 0;
+}
+
+
+/* MENU */
+
+.navbar {
+    background: #020611;
+    padding: 15px;
+    position: relative;
+    z-index: 100;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    color: white;
+}
+
+.nav-link {
+    color: white !important;
+}
+
+.nav-link:hover {
+    color: #078bff !important;
+}
+
+
+/* APRESENTAÇÃO */
+
+.inicio {
+    margin-top: 25px;
+    margin-bottom: 40px;
+}
+
+.corB {
+    background-image: url("../img/Banner Musical Futurista em Azul Neon.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 50vh;
+
+    display: flex;
+    align-items: center;
+}
+
+#localizao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    position: relative;
+    right: 30%;
+}
+
+
+/* ÍCONE DA APRESENTAÇÃO */
+
+.icone-musica {
+    color: #078bff;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+
+/* TEXTOS */
+
+#cd {
+    font-size: 60px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 5px;
+}
+
+#cdazul {
+    color: #078bff;
+}
+
+#localizao h2 {
+    font-size: 29px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 15px;
+}
+
+#localizao p {
+    color: #d5dbea;
+    font-size: 16px;
+    line-height: 1.4;
+    max-width: 300px;
+}
+
+
+/* BOTÃO COMEÇAR */
+
+.comecar {
+    background: #078bff;
+    color: white;
+    border: 1px solid #35aaff;
+    border-radius: 30px;
+    padding: 11px 22px;
+    font-weight: bold;
+    box-shadow: 0 0 12px #087bff;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.comecar:hover {
+    background: #0065d8;
+    box-shadow: 0 0 18px #087bff;
+}
+
+
+/* CATEGORIAS */
+
+.categorias h2 {
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+}
+
+.categoria {
+    background: #0b142b;
+    border: 1px solid #253653;
+    border-radius: 12px;
+    color: white;
+    padding: 12px 5px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.categoria i {
+    color: #078bff;
+    font-size: 27px;
+    margin-bottom: 5px;
+}
+
+.categoria p {
+    font-size: 12px;
+    margin: 0;
+}
+
+.categoria:hover {
+    border-color: #078bff;
+    background: #101e3b;
+}
+
+
+/* PESQUISA */
+
+.pesquisa-musicas {
+    width: 40%;
+    max-width: 500px;
+
+    position: relative;
+    z-index: 200;
+}
+
+.campo-busca {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    background: #0b1425;
+    border: 1px solid #087bff;
+    border-radius: 30px;
+
+    padding: 5px 10px;
+    box-shadow: 0 0 12px #087bff33;
+}
+
+.campo-busca input {
+    width: 100%;
+    min-width: 0;
+
+    background: transparent;
+    border: none;
+    outline: none;
+
+    padding: 10px;
+    color: white;
+}
+
+.campo-busca input::placeholder {
+    color: #8995ad;
+}
+
+.campo-busca button {
+    background: #087bff;
+    border: none;
+    border-radius: 50%;
+
+    width: 40px;
+    height: 40px;
+
+    flex-shrink: 0;
+
+    color: white;
+    cursor: pointer;
+}
+
+.campo-busca button:hover {
+    background: #0065d8;
+}
+
+
+/* RESULTADOS DA PESQUISA */
+
+#resultados {
+    display: none;
+
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    width: 100%;
+    max-height: 350px;
+
+    overflow-y: auto;
+
+    margin-top: 10px;
+    padding: 15px;
+
+    background: #050b19;
+    border: 1px solid #087bff;
+    border-radius: 12px;
+
+    color: white;
+
+    z-index: 9999;
+    box-shadow: 0 0 12px #087bff;
+}
+
+#resultados h2 {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+
+/* CADA RESULTADO */
+
+.resultado-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    background: #080f20;
+    border: 1px solid #253653;
+
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.resultado-item i {
+    color: #078bff;
+    font-size: 25px;
+}
+
+.resultado-item h3 {
+    color: white;
+    font-size: 16px;
+    margin: 0;
+}
+
+.resultado-item p {
+    color: #aab5c9;
+    margin: 0;
+}
+
+
+/* RODAPÉ */
+
+footer {
+    color: #8995ad;
+    border-top: 1px solid #253653;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer h4 {
+    color: white;
+}
+
+
+
+
+@media (max-width: 991px) {
+
+    .navbar .container {
+        flex-wrap: wrap;
+    }
+
+    .pesquisa-musicas {
+        width: 100%;
+        max-width: 100%;
+        order: 3;
+        margin-top: 15px;
+    }
+
+    .navbar-toggler {
+        margin-left: auto;
+    }
+
+    .navbar-collapse {
+        order: 4;
+        flex-basis: 100%;
+    }
+
+}
+
+
+
+
+@media (max-width: 576px) {
+
+    .corB {
+        background-image: none;
+        min-height: auto;
+        padding: 30px 20px 20px;
+    }
+
+    #localizao {
+        position: static;
+        width: 100%;
+        align-items: center;
+        right: auto;
+    }
+
+    #cd {
+        font-size: 43px;
+    }
+
+    #localizao h2 {
+        font-size: 25px;
+    }
+
+    #localizao p {
+        font-size: 14px;
+    }
+
+    .categorias {
+        text-align: center;
+    }
+
+    .pesquisa-musicas {
+        width: 100%;
+    }
+
+    #resultados {
+        width: 100%;
+    }
+
+}
+
+
+
+
+@media (max-width: 400px) {
+
+    .campo-busca {
+        padding: 4px 7px;
+    }
+
+    .campo-busca input {
+        font-size: 13px;
+    }
+
+}
